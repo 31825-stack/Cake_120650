@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Portfolio สุพิชฌาย์ ดีมานพ</title>
+  <script>
+    const FB = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a8d4"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+    window.addEventListener('error', function (e) {
+      if (e.target && e.target.tagName === 'IMG' && !e.target.dataset.fb) { e.target.dataset.fb = 1; e.target.src = FB; }
+    }, true);
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { pink: { 50:'#fdf2f8',100:'#fce7f3',200:'#fbcfe8',300:'#f9a8d4',400:'#f472b6',500:'#ec4899',600:'#db2777' },
+                navy: { 50:'#eff6ff',100:'#dbeafe',500:'#2563eb',600:'#1d4ed8',700:'#1e40af',800:'#1e3a8a',900:'#172554' } },
+      fontFamily: { sans: ['Prompt', 'sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+  <!-- ===== Navbar ===== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-navy-800">Supichaya<span class="text-pink-500">.</span>Portfolio</a>
+      <button id="menuBtn" class="md:hidden p-2 text-navy-800" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex items-center gap-1 absolute md:static top-16 inset-x-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 shadow md:shadow-none">
+        <li><a href="index.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-3 py-2 font-medium text-pink-500 border-b-2 border-pink-500">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pt-16">
+    <section class="bg-gradient-to-r from-pink-50 to-navy-50 py-12 text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-navy-800">ประวัติส่วนตัว</h1>
+      <div class="w-16 h-1 bg-pink-500 mx-auto mt-3 rounded"></div>
+    </section>
+
+    <!-- ===== Intro ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-14 grid md:grid-cols-5 gap-10 items-start">
+      <div class="md:col-span-2">
+        <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียน/รูปถ่ายของคุณ: images/about-1.jpg -->
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" class="w-full aspect-square object-cover rounded-3xl shadow-xl">
+      </div>
+      <div class="md:col-span-3">
+        <h2 class="text-2xl font-bold text-navy-800">เกี่ยวกับฉัน</h2>
+        <p class="mt-4 leading-relaxed">สวัสดีค่ะ ชื่อ <b>สุพิชฌาย์ ดีมานพ</b> (ชื่อเล่น: [ใส่ชื่อเล่น]) อายุ 17 ปี กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 6 ที่โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา เป็นคนชอบเรียนรู้สิ่งใหม่ ชอบลงมือทำโครงงาน และสนุกกับการทำงานเป็นทีม</p>
+
+        <h3 class="mt-8 text-xl font-semibold text-navy-800">ข้อมูลการศึกษา</h3>
+        <ul class="mt-3 space-y-3">
+          <li class="flex gap-3">
+            <span class="w-3 h-3 mt-2 rounded-full bg-pink-500 shrink-0"></span>
+            <div><p class="font-medium">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p><p class="text-sm text-slate-500">ม.4 – ม.6 | แผนการเรียน [ใส่แผนการเรียน]</p></div>
+          </li>
+          <li class="flex gap-3">
+            <span class="w-3 h-3 mt-2 rounded-full bg-navy-600 shrink-0"></span>
+            <div><p class="font-medium">โรงเรียน [ใส่ชื่อโรงเรียนมัธยมต้น]</p><p class="text-sm text-slate-500">ม.1 – ม.3</p></div>
+          </li>
+        </ul>
+
+        <div class="mt-6 grid grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-pink-50 p-5 text-center">
+            <p class="text-3xl font-bold text-pink-500">3.xx</p>
+            <p class="text-sm text-slate-600">GPAX (สะสมถึงภาคเรียนล่าสุด)</p>
+          </div>
+          <div class="rounded-2xl bg-navy-50 p-5 text-center">
+            <p class="text-3xl font-bold text-navy-700">xx/xx</p>
+            <p class="text-sm text-slate-600">GPA วิชาเอก/วิชาที่เกี่ยวข้องกับคณะ</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Statement of Purpose ===== -->
+    <section class="bg-navy-50 py-14">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-2xl font-bold text-navy-800 text-center">Statement of Purpose</h2>
+        <div class="w-16 h-1 bg-pink-500 mx-auto mt-3 mb-8 rounded"></div>
+        <div class="bg-white rounded-3xl shadow-md p-8 border-l-8 border-pink-500 leading-relaxed space-y-4">
+          <p>ฉันเริ่มสนใจในสาขาที่เลือกจากประสบการณ์ที่ได้ลงมือทำโครงงานในโรงเรียน ซึ่งทำให้เห็นว่าความรู้ในห้องเรียนสามารถนำไปแก้ปัญหาจริงได้ [เล่าเหตุการณ์ที่จุดประกายความสนใจของคุณ]</p>
+          <p>ตลอดช่วงมัธยมปลาย ฉันพัฒนาตนเองผ่านการเข้าร่วมค่ายวิชาการ การแข่งขัน และกิจกรรมจิตอาสา ทำให้ได้ฝึกทักษะการคิดวิเคราะห์ การสื่อสาร และความเป็นผู้นำ [ระบุกิจกรรมสำคัญและสิ่งที่ได้เรียนรู้]</p>
+          <p>ฉันเชื่อว่าการศึกษาต่อในคณะ [ใส่คณะเป้าหมาย] จะช่วยให้ฉันต่อยอดความสามารถและนำความรู้ไปสร้างประโยชน์ให้สังคมได้ในอนาคต [เล่าเป้าหมายระยะยาวของคุณ]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <h2 class="text-2xl font-bold text-navy-800 text-center">ทักษะความสามารถ</h2>
+      <div class="w-16 h-1 bg-pink-500 mx-auto mt-3 mb-10 rounded"></div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5 text-center">
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">💻</div><p class="mt-3 font-semibold text-navy-800">การเขียนโปรแกรม</p><p class="text-xs text-slate-500 mt-1">HTML, CSS, JavaScript, Python</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">🔬</div><p class="mt-3 font-semibold text-navy-800">วิจัยและทดลอง</p><p class="text-xs text-slate-500 mt-1">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">🗣️</div><p class="mt-3 font-semibold text-navy-800">การนำเสนอ</p><p class="text-xs text-slate-500 mt-1">พูดต่อหน้าชุมชน/เวทีประกวด</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">🌐</div><p class="mt-3 font-semibold text-navy-800">ภาษาอังกฤษ</p><p class="text-xs text-slate-500 mt-1">IELTS / TOEIC: [ใส่คะแนน]</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">🤝</div><p class="mt-3 font-semibold text-navy-800">ทำงานเป็นทีม</p><p class="text-xs text-slate-500 mt-1">ประสานงาน แบ่งหน้าที่</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">🎨</div><p class="mt-3 font-semibold text-navy-800">ออกแบบกราฟิก</p><p class="text-xs text-slate-500 mt-1">Canva, Figma</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">📊</div><p class="mt-3 font-semibold text-navy-800">วิเคราะห์ข้อมูล</p><p class="text-xs text-slate-500 mt-1">Excel, Google Sheets</p></div>
+        <div class="rounded-2xl border border-slate-100 shadow-sm hover:shadow-lg transition p-6"><div class="text-4xl">⏰</div><p class="mt-3 font-semibold text-navy-800">บริหารเวลา</p><p class="text-xs text-slate-500 mt-1">วางแผนและรับผิดชอบงาน</p></div>
+      </div>
+      <div class="mt-12 max-w-3xl mx-auto rounded-3xl overflow-hidden shadow-lg">
+        <!-- เปลี่ยนเป็นรูปกิจกรรมการเรียนอื่นของคุณ: images/about-2.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="นักเรียนทำงานกลุ่ม" class="w-full aspect-video object-cover">
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-navy-900 text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 สุพิชฌาย์ ดีมานพ | โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-pink-300">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-300">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-300">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-300">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-300">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('menu').classList.toggle('hidden'));
+  </script>
+</body>
+</html>
