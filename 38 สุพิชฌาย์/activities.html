@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและเกียรติบัตร | Portfolio สุพิชฌาย์ ดีมานพ</title>
+  <script>
+    const FB = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f9a8d4"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+    window.addEventListener('error', function (e) {
+      if (e.target && e.target.tagName === 'IMG' && !e.target.dataset.fb) { e.target.dataset.fb = 1; e.target.src = FB; }
+    }, true);
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      colors: { pink: { 50:'#fdf2f8',100:'#fce7f3',200:'#fbcfe8',300:'#f9a8d4',400:'#f472b6',500:'#ec4899',600:'#db2777' },
+                navy: { 50:'#eff6ff',100:'#dbeafe',500:'#2563eb',600:'#1d4ed8',700:'#1e40af',800:'#1e3a8a',900:'#172554' } },
+      fontFamily: { sans: ['Prompt', 'sans-serif'] } } } }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-slate-700 bg-white">
+
+  <!-- ===== Navbar ===== -->
+  <header class="fixed top-0 inset-x-0 z-40 bg-white/90 backdrop-blur shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-navy-800">Supichaya<span class="text-pink-500">.</span>Portfolio</a>
+      <button id="menuBtn" class="md:hidden p-2 text-navy-800" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex items-center gap-1 absolute md:static top-16 inset-x-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 shadow md:shadow-none">
+        <li><a href="index.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">หน้าแรก</a></li>
+        <li><a href="about.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">ผลงาน</a></li>
+        <li><a href="activities.html" class="block px-3 py-2 font-medium text-pink-500 border-b-2 border-pink-500">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block px-3 py-2 font-medium text-slate-600 hover:text-pink-500">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pt-16">
+    <section class="bg-gradient-to-r from-pink-50 to-navy-50 py-12 text-center">
+      <h1 class="text-3xl md:text-4xl font-bold text-navy-800">กิจกรรมและเกียรติบัตร</h1>
+      <div class="w-16 h-1 bg-pink-500 mx-auto mt-3 rounded"></div>
+    </section>
+
+    <!-- ===== Activities Gallery ===== -->
+    <section class="max-w-6xl mx-auto px-4 py-14">
+      <h2 class="text-2xl font-bold text-navy-800">แกลเลอรีกิจกรรม</h2>
+      <p class="text-slate-500 mt-1 mb-8">ค่ายวิชาการ จิตอาสา และกิจกรรมต่าง ๆ ที่เข้าร่วม (คลิกที่รูปเพื่อขยาย)</p>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 1: images/activity-1.jpg -->
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการ" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">ค่ายวิชาการ [ใส่ชื่อค่าย]</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 2: images/activity-2.jpg -->
+          <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมจิตอาสา" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">กิจกรรมจิตอาสา</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 3: images/activity-3.jpg -->
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="อบรมสัมมนา" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">อบรมสัมมนา [ใส่ชื่องาน]</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 4: images/activity-4.jpg -->
+          <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">กิจกรรมแลกเปลี่ยนเรียนรู้</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 5: images/activity-5.jpg -->
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="การประชุมและนำเสนอ" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">การนำเสนอผลงาน</figcaption>
+        </figure>
+
+        <figure class="group relative overflow-hidden rounded-2xl shadow-md cursor-zoom-in">
+          <!-- เปลี่ยนเป็นรูปกิจกรรม 6: images/activity-6.jpg -->
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมกลุ่มเพื่อน" class="lb w-full aspect-square object-cover group-hover:scale-105 transition duration-500">
+          <figcaption class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-navy-900/80 to-transparent text-white text-sm p-3">กิจกรรมกลุ่มสัมพันธ์</figcaption>
+        </figure>
+
+      </div>
+    </section>
+
+    <!-- ===== Certificates ===== -->
+    <section class="bg-navy-50 py-14">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-2xl font-bold text-navy-800">เกียรติบัตรและรางวัล</h2>
+        <p class="text-slate-500 mt-1 mb-8">คลิกที่เกียรติบัตรเพื่อดูภาพขนาดใหญ่</p>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 1: images/cert-1.jpg -->
+            <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 1" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">รางวัลชนะเลิศ</b><br><span class="text-slate-500">[ใส่ชื่อการแข่งขัน] ปี 2568</span></figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 2: images/cert-2.jpg -->
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 2" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">เกียรติบัตรจิตอาสา</b><br><span class="text-slate-500">[ใส่หน่วยงาน] ปี 2568</span></figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 3: images/cert-3.jpg -->
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 3" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">เข้าร่วมค่ายวิชาการ</b><br><span class="text-slate-500">[ใส่ชื่อค่าย] ปี 2567</span></figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 4: images/cert-4.jpg -->
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 4" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">รางวัลการเขียนเรื่องสั้น</b><br><span class="text-slate-500">ระดับโรงเรียน ปี 2567</span></figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 5: images/cert-5.jpg -->
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 5" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">ผลสอบภาษาอังกฤษ</b><br><span class="text-slate-500">[IELTS/TOEIC] คะแนน [ใส่คะแนน]</span></figcaption>
+          </figure>
+
+          <figure class="bg-white rounded-2xl shadow-md p-3 cursor-zoom-in hover:shadow-xl transition">
+            <!-- เปลี่ยนเป็นรูปเกียรติบัตร 6: images/cert-6.jpg -->
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตร 6" class="lb w-full aspect-video object-cover rounded-xl">
+            <figcaption class="mt-3 text-sm text-center"><b class="text-navy-800">เกียรติบัตรผลการเรียนดีเด่น</b><br><span class="text-slate-500">โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</span></figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Lightbox ===== -->
+  <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/85 flex items-center justify-center p-4 cursor-zoom-out">
+    <button id="lbClose" class="absolute top-4 right-5 text-white text-4xl leading-none hover:text-pink-300" aria-label="ปิด">×</button>
+    <img id="lbImg" src="" alt="" class="max-w-full max-h-[90vh] object-contain rounded-xl shadow-2xl">
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="bg-navy-900 text-slate-300">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+      <p>© 2026 สุพิชฌาย์ ดีมานพ | โรงเรียนเตรียมอุดมศึกษาพัฒนาการรัชดา</p>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-pink-300">หน้าแรก</a>
+        <a href="about.html" class="hover:text-pink-300">ประวัติ</a>
+        <a href="projects.html" class="hover:text-pink-300">ผลงาน</a>
+        <a href="activities.html" class="hover:text-pink-300">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-pink-300">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('menu').classList.toggle('hidden'));
+
+    // ----- Lightbox -----
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    document.querySelectorAll('img.lb').forEach(img => img.addEventListener('click', () => {
+      lbImg.src = img.src.replace('w=800', 'w=1600');
+      lbImg.alt = img.alt;
+      lb.classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }));
+    function closeLb() { lb.classList.add('hidden'); document.body.classList.remove('overflow-hidden'); }
+    lb.addEventListener('click', closeLb);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+  </script>
+</body>
+</html>
